@@ -28,3 +28,6 @@ int main() {
     std::cout << "Оно работает! (или нет...)" << std::endl;
     return 0;
 }
+
+<img width="1280" height="949" alt="image" src="https://github.com/user-attachments/assets/e5a7de90-5c25-494a-9798-6437f7bd6470" />
+
